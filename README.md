@@ -63,11 +63,3 @@ Yippiee, you got no tasks! :>
 
 ---
 
-### 🧃 Future Ideas
-
-* Save tasks to a file so they don’t disappear when you close the program
-* Add a “delete one task” option
-* Add task priorities (low, medium, high)
-
----
-
